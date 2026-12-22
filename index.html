@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Визитная карточка — Африка</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    padding: 30px 10px;
+    margin: 0;
+  }
+  .card {
+    width: 700px;
+    max-width: 100%;
+    background: #fff;
+    border: 2px solid #333;
+    padding: 0;
+  }
+  .header {
+    background: #c97b3a;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  .header h1 {
+    font-size: 36px;
+    margin: 0 0 5px 0;
+  }
+  .header .subtitle {
+    font-size: 14px;
+    font-style: italic;
+  }
+  .photo {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+  }
+  .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .content {
+    padding: 20px;
+  }
+  .section {
+    border-bottom: 1px solid #ddd;
+  }
+  .section:last-child {
+    border-bottom: none;
+  }
+  .section-title {
+    padding: 12px 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+    transition: background 0.2s;
+  }
+  .section-title:hover {
+    background: #f9f9f9;
+  }
+  .section-title .arrow {
+    font-size: 12px;
+    transition: transform 0.3s;
+  }
+  .section-title.active .arrow {
+    transform: rotate(180deg);
+  }
+  .section-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    padding: 0 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+  }
+  .section-content.open {
+    max-height: 300px;
+    padding: 0 10px 15px 10px;
+  }
+  .footer {
+    background: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <h1>АФРИКА</h1>
+    <div class="subtitle">Второй по величине материк Земли</div>
+  </div>
+
+  <div class="photo">
+    <img src="https://avatars.mds.yandex.net/i?id=21000963a7a6f2d71dba23a94e04ee186bf71bc5-9182046-images-thumbs&n=13" alt="Африканская саванна">
+  </div>
+
+  <div class="content">
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Площадь и расположение</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Площадь — 30,4 млн км². Это второй материк после Евразии, занимает около 20% суши. Через Африку проходит экватор и нулевой меридиан.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Население и страны</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Население — около 1,5 млрд человек. На материке 54 государства. Крупнейшие страны: Нигерия, Египет, Эфиопия, ДР Конго.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Климат</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Самый жаркий материк. Климатические пояса: экваториальный, субэкваториальный, тропический, субтропический. На севере и юге — пустыни.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Рельеф</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Преобладают равнины и плато. Высшая точка — вулкан Килиманджаро (5895 м). Низшая — впадина озера Ассаль (−155 м). На востоке — Великий разлом.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Реки и озёра</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Главная река — Нил (6650 км), одна из самых длинных в мире. Другие крупные реки: Конго, Нигер, Замбези. Озёра: Виктория, Танганьика, Чад.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Пустыни</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Сахара — крупнейшая жаркая пустыня мира (9,2 млн км²). На юге расположены пустыни Калахари и Намиб.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Полезные ископаемые</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Африка богата ресурсами: золото, алмазы, нефть, медь, уран, марганец, кобальт. Здесь добывается большая часть мировых алмазов.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Животный и растительный мир</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Растения: баобаб, акация, пальмы. Животные: львы, слоны, жирафы, зебры, носороги, бегемоты, антилопы. Здесь сохранилась самая богатая дикая фауна планеты.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" onclick="toggleSection(this)">
+        <span>Океаны и моря</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="section-content">
+        Омывается Атлантическим и Индийским океанами. На севере — Средиземное море, на северо-востоке — Красное море. Крупнейший остров — Мадагаскар.
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    Гололобов Дима 7б
+    
+</div>
+
+<script>
+  function toggleSection(titleEl) {
+    const content = titleEl.nextElementSibling;
+    const isOpen = content.classList.contains('open');
+    
+    // Закрываем все секции
+    document.querySelectorAll('.section-content').forEach(c => c.classList.remove('open'));
+    document.querySelectorAll('.section-title').forEach(t => t.classList.remove('active'));
+    
+    // Открываем текущую, если она была закрыта
+    if (!isOpen) {
+      content.classList.add('open');
+      titleEl.classList.add('active');
+    }
+  }
+</script>
+
+</body>
+</html>
